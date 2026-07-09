@@ -1,0 +1,15 @@
+# 敏感密钥配置文件
+.env
+# Python缓存文件
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+# 虚拟环境目录
+venv/
+.venv/
+# 日志文件
+*.log
+# 系统隐藏垃圾文件
+.DS_Store
+Thumbs.db
